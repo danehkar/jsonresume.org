@@ -17,16 +17,6 @@
     },
     "profiles": [
       {
-        "network": "Academic Website",
-        "username": "danehkar.net",
-        "url": "https://danehkar.net/"
-      },
-      {
-        "network": "Software Portfolio",
-        "username": "danehkar.github.io",
-        "url": "https://danehkar.github.io/"
-      },
-      {
         "network": "GitHub",
         "username": "danehkar",
         "url": "https://github.com/danehkar"
@@ -47,17 +37,7 @@
         "url": "https://scholar.google.com/citations?user=a2LX8coAAAAJ"
       },
       {
-        "network": "Scopus",
-        "username": "34972723700",
-        "url": "https://www.scopus.com/authid/detail.uri?authorId=34972723700"
-      },
-      {
-        "network": "Web of Science",
-        "username": "C-2053-2009",
-        "url": "https://www.webofscience.com/wos/author/rid/C-2053-2009"
-      },
-      {
-        "network": "X (Twitter)",
+        "network": "Twitter",
         "username": "danehkar",
         "url": "https://twitter.com/danehkar"
       }
@@ -70,8 +50,7 @@
       "startDate": "2025-06-01",
       "highlights": [
         "Develop and evaluate MCP-based agents for natural-language access to astronomical archives and associated benchmarks.",
-        "Contribute to AI-assisted modernization of XSTAR in Python and C++.",
-        "Presented AstroAKD (oral) and xstar-tools (poster) at ADASS XXXVI, Perth, Australia, November 2026."
+        "Contribute to AI-assisted modernization of XSTAR in Python and C++."
       ],
       "summary": "Support NASA’s Interagency Implementation and Advanced Concepts Team (IMPACT) through scientific software modernization, astronomical data discovery, AI-agent evaluation, and scientific validation.",
       "url": "https://sti.usra.edu/",
@@ -317,13 +296,6 @@
       "releaseDate": "2022",
       "url": "https://scixplorer.org/abs/2022ApJS..260...14D/abstract",
       "summary": "Danehkar, A. (2022). The Astrophysical Journal Supplement Series, 260, 14."
-    },
-    {
-      "name": "MPI_XSTAR: MPI-based Parallelization of the XSTAR Photoionization Program",
-      "publisher": "Publications of the Astronomical Society of the Pacific",
-      "releaseDate": "2018",
-      "url": "https://scixplorer.org/abs/2018PASP..130b4501D/abstract",
-      "summary": "Danehkar, A., Nowak, M. A., Lee, J. C., & Smith, R. K. (2018). Publications of the Astronomical Society of the Pacific, 130, 024501."
     }
   ],
   "skills": [
@@ -369,16 +341,15 @@
         "IDL",
         "MPI",
         "Git",
-        "Linux",
-        "Numerical algorithms"
+        "Linux"
       ]
     },
     {
       "name": "Artificial Intelligence and Astroinformatics",
       "keywords": [
-        "Large language models (LLMs)",
+        "LLMs",
         "AI agents",
-        "Model Context Protocol (MCP)",
+        "MCP",
         "Astronomical data discovery",
         "Benchmarking",
         "Scientific validation",
@@ -428,7 +399,7 @@
     },
     {
       "name": "chianti-tools",
-      "summary": "Plasma diagnostics and chemical abundance analysis using CHIANTI atomic data.",
+      "summary": "Plasma diagnostics and abundance analysis using CHIANTI atomic data.",
       "description": "Plasma diagnostics and chemical abundance analysis using CHIANTI atomic data.",
       "url": "https://github.com/chianti-tools/chianti-tools",
       "keywords": [
