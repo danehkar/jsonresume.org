@@ -1,17 +1,36 @@
 name: Update Resume Gist
 
-on: push
+on:
+  push:
+    branches: [main]
+    paths:
+      - resume.json
+      - .github/workflows/gist.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: resume-gist
+  cancel-in-progress: false
 
 jobs:
   update-resume-gist:
-    runs-on: ubuntu-latest 
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
     steps:
-    - name: Checkout Repository
-      uses: actions/checkout@v3
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
-    - name: Update Resume Gist
-      uses: exuanbo/actions-deploy-gist@v1
-      with:
-        token: ${{ secrets.TOKEN }}
-        gist_id: 5c8f552409fd955b86da8c781798af21
-        file_path: resume.json
+      - name: Validate Resume JSON
+        run: python3 -m json.tool resume.json > /dev/null
+
+      - name: Update Resume Gist
+        uses: exuanbo/actions-deploy-gist@v1
+        with:
+          token: ${{ secrets.TOKEN }}
+          gist_id: 5c8f552409fd955b86da8c781798af21
+          file_path: resume.json

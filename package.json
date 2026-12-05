@@ -1,22 +1,26 @@
 {
-  "name": "thomasdavis",
+  "name": "danehkar-jsonresume",
   "version": "1.0.0",
-  "description": "This is the resume of Thomas Davis. God of web development.",
-  "main": "index.js",
+  "description": "Public academic and professional resume of Ashkbiz Danehkar in JSON Resume format.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node -e \"JSON.parse(require('fs').readFileSync('resume.json', 'utf8')); console.log('resume.json is valid JSON')\""
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/thomasdavis/resume.git"
+    "url": "git+https://github.com/danehkar/jsonresume.org.git"
   },
   "keywords": [
-    "resume"
+    "resume",
+    "jsonresume",
+    "astrophysics",
+    "astronomy",
+    "scientific-computing"
   ],
-  "author": "Thomas Davis",
+  "author": "Ashkbiz Danehkar",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/thomasdavis/resume/issues"
+    "url": "https://github.com/danehkar/jsonresume.org/issues"
   },
-  "homepage": "https://github.com/thomasdavis/resume#readme"
+  "homepage": "https://jsonresume.org/@danehkar",
+  "private": true
 }

@@ -1,24 +1,36 @@
+# Ashkbiz Danehkar — JSON Resume
 
-The easy way to host your resume is by making a `resume.json` on gist.github.com. 
+Public academic and professional résumé of Ashkbiz (Ash) Danehkar, Scientist (Astronomy), in the [JSON Resume](https://jsonresume.org/) format. The résumé retains the Kendall theme and complements the full academic CV.
 
-For example mine can be found at https://gist.github.com/thomasdavis/c9dcfa1b37dec07fb2ee7f36d7278105 which then automatically gets hosted at https://registry.jsonresume.org/thomasdavis 
+- [Rendered résumé](https://jsonresume.org/@danehkar)
+- [Academic website and CV](https://danehkar.net/cv/)
+- [Scientific software portfolio](https://danehkar.github.io/)
+- [Complete publications list](https://danehkar.net/publications/refereed-papers/)
+- [Public résumé Gist](https://gist.github.com/danehkar/5c8f552409fd955b86da8c781798af21)
 
-You can just edit your Gist using the online GUI and it should update within less than a minute. 
+## Update the résumé
 
-## But
+Edit `resume.json` in this repository. This is the source of truth for the published Gist. The file contains public information only; do not add private contact details or credentials.
 
-If you would like to have your `resume.json` in a repository aka like this. 
+Validate JSON syntax before committing:
 
-You can set up a Github Action that automatically updates your gist `resume.json` to match what is in your repo everytime you push. 
+```sh
+python3 -m json.tool resume.json > /dev/null
+# Or, with Node.js installed:
+npm test
+```
 
-If you checkout the `.github/workflows/gist.yml` file you should be able to figure it out with relative ease. Or feel free to ping me an issue. 
+For field definitions and full schema validation, see the [JSON Resume schema](https://jsonresume.org/schema). No local package installation or build step is needed for the Gist-based publishing workflow.
 
-The basic steps are 
+## Publish to JSON Resume
 
-1) Create a gist called `resume.json` 
-2) Create or fork this repo and commit your updated `resume.json` 
-3) Create a Personal Github token that has just the `gist` scope 
-4) Go to your repository settings, then to the secrets page, and add a new secret called `TOKEN` with the value being from the token you created in 3) 
-5) Now simply push to your repo, and your `resume.json` from the repo, will publish and override your gist `resume.json` and thus updating the registry to match
+The GitHub Actions workflow `.github/workflows/gist.yml` publishes `resume.json` to the existing Gist when the file or workflow changes on `main`. It also supports manual runs from `main`.
 
-Enjoy!
+1. Ensure the repository Actions secret `TOKEN` contains a GitHub token authorized to edit the existing Gist. Never commit the token to the repository.
+2. Commit and push the updated `resume.json` to `main`.
+3. Check the **Update Resume Gist** workflow under the repository's Actions tab.
+4. Confirm the Gist and rendered résumé show the updated information. The public renderer may cache content or omit sections not supported by the Kendall theme.
+
+To republish manually, open the workflow in GitHub Actions, choose **Run workflow**, and select `main`.
+
+The repository originated from a Gist-based JSON Resume publishing template. The résumé content and repository metadata have been personalized for Ashkbiz Danehkar.

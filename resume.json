@@ -4,63 +4,103 @@
   },
   "basics": {
     "name": "Ashkbiz Danehkar",
-    "label": "Scientist at USRA",
+    "label": "Scientist (Astronomy) at USRA",
     "image": "https://avatars.githubusercontent.com/u/29321896?s=400&u=11d73fbdea5cc980367a9923ed09841e79ad2b89&v=4",
-    "phone": "",
     "url": "https://danehkar.net/",
-    "summary": "Ashkbiz (Ash) Danehkar works as a scientist in astronomy at the Universities Space Research Association (USRA). Prior to his employment at USRA, he was a scientist (astrophysicist) at Eureka Scientific, where he receives financial support from NASA grants from 2022 until 2025. Previously, he held a position as a research fellow at the University of Michigan (2019–2021) and a postdoctoral position at the Harvard-Smithsonian Center for Astrophysics (2015–2018). In 2014, he earned his Ph.D. from Macquarie University. Ash's primary areas of interest lie in theoretical, observational, and computational astrophysics. They specifically focus on studying outflows in active galactic nuclei, starburst feedback in galaxies, astrophysics related to the interstellar medium, and the gravitational physics associated with black holes.",
+    "summary": "Ashkbiz (Ash) Danehkar is a Scientist (Astronomy) at the Science and Technology Institute of the Universities Space Research Association (USRA) in Huntsville, Alabama, supporting NASA's ODSI initiative. His research spans high-energy astrophysics, black hole accretion, active galactic nuclei, galactic feedback, ionized astrophysical plasmas, computational astrophysics, and artificial intelligence for astronomy. His recent work includes scientific software development, AI-assisted modernization of astrophysical codes, and the evaluation of AI agents for astronomical data discovery. Previously, he held research appointments at Eureka Scientific (2022–2025), the University of Michigan (2019–2021), and the Harvard-Smithsonian Center for Astrophysics (2015–2018). He received his PhD in Physics and Astronomy from Macquarie University in 2014.",
     "location": {
       "postalCode": "35805",
       "city": "Huntsville",
       "countryCode": "US",
       "address": "Universities Space Research Association",
-       "region": "Alabama"
+      "region": "Alabama"
     },
     "profiles": [
+      {
+        "network": "Academic Website",
+        "username": "danehkar.net",
+        "url": "https://danehkar.net/"
+      },
+      {
+        "network": "Software Portfolio",
+        "username": "danehkar.github.io",
+        "url": "https://danehkar.github.io/"
+      },
+      {
+        "network": "GitHub",
+        "username": "danehkar",
+        "url": "https://github.com/danehkar"
+      },
       {
         "network": "LinkedIn",
         "username": "danehkar",
         "url": "https://www.linkedin.com/in/danehkar/"
       },
       {
-        "network": "Twitter",
-        "username": "danehkar",
-        "url": "https://twitter.com/danehkar"
+        "network": "ORCID",
+        "username": "0000-0003-4552-5997",
+        "url": "https://orcid.org/0000-0003-4552-5997"
       },
       {
-        "url": "https://github.com/danehkar",
+        "network": "Google Scholar",
+        "username": "a2LX8coAAAAJ",
+        "url": "https://scholar.google.com/citations?user=a2LX8coAAAAJ"
+      },
+      {
+        "network": "Scopus",
+        "username": "34972723700",
+        "url": "https://www.scopus.com/authid/detail.uri?authorId=34972723700"
+      },
+      {
+        "network": "Web of Science",
+        "username": "C-2053-2009",
+        "url": "https://www.webofscience.com/wos/author/rid/C-2053-2009"
+      },
+      {
+        "network": "X (Twitter)",
         "username": "danehkar",
-        "network": "GitHub"
+        "url": "https://twitter.com/danehkar"
       }
     ]
   },
   "work": [
     {
       "name": "Universities Space Research Association",
-      "position": "Scientist",
+      "position": "Scientist (Astronomy)",
       "startDate": "2025-06-01",
-      "highlights": [],
-      "summary": "Support NASA's Interagency Implementation and Advanced Concepts Team (IMPACT).",
+      "highlights": [
+        "Develop and evaluate MCP-based agents for natural-language access to astronomical archives and associated benchmarks.",
+        "Contribute to AI-assisted modernization of XSTAR in Python and C++.",
+        "Presented AstroAKD (oral) and xstar-tools (poster) at ADASS XXXVI, Perth, Australia, November 2026."
+      ],
+      "summary": "Support NASA’s Interagency Implementation and Advanced Concepts Team (IMPACT) through scientific software modernization, astronomical data discovery, AI-agent evaluation, and scientific validation.",
       "url": "https://sti.usra.edu/",
       "location": "Huntsville, AL, USA"
     },
     {
-      "name": "Eureka Scientific Inc",
-      "position": "Research Scientist",
+      "name": "Eureka Scientific Inc.",
+      "position": "Research Scientist (Astrophysics)",
       "startDate": "2022-03-01",
       "endDate": "2025-05-31",
-      "highlights": [],
-      "summary": "Perform X-ray data analysis to measure the spins of black holes in radio-quiet active galactic nuclei.",
+      "highlights": [
+        "Principal investigator of three NASA research awards (ADAP, Fermi Theory, and NICER GO).",
+        "Investigated black hole spins in radio-quiet active galactic nuclei and the X-ray evolution of IGR J12580+0134.",
+        "Studied the origin of the Fermi and eROSITA bubbles using radiation-hydrodynamic simulations."
+      ],
+      "summary": "Conducted NASA-funded research on black hole accretion, relativistic X-ray spectroscopy, galactic feedback, and tidal disruption events.",
       "url": "https://eurekasci.com/",
       "location": "Oakland, CA, USA"
     },
     {
       "name": "University of Michigan",
-      "position": "Research Fellow",
+      "position": "Research Fellow (Astronomy)",
       "startDate": "2019-01-01",
       "endDate": "2021-12-31",
-      "highlights": [],
-      "summary": "Conduct numerical simulations and photoionization models to study starburst superwinds.",
+      "highlights": [
+        "Studied catastrophic cooling and ionization structure in starburst-driven outflows.",
+        "Mentored undergraduate researchers through the Undergraduate Research Opportunity Program and related research projects."
+      ],
+      "summary": "Investigated radiative cooling and stellar feedback in galactic superwinds using hydrodynamic simulations and nonequilibrium photoionization modeling.",
       "url": "https://umich.edu/",
       "location": "Ann Arbor, MI, USA"
     },
@@ -69,18 +109,23 @@
       "position": "Postdoctoral Fellow",
       "startDate": "2015-09-01",
       "endDate": "2018-12-31",
-      "highlights": [],
-      "summary": "Perform X-ray spectral analysis on active galactic nuclei and symbiotic systems, and imaging analysis on ionized nebulae.",
+      "highlights": [
+        "Studied ultrafast outflows in quasars and X-ray variability in symbiotic systems.",
+        "Developed MPI-based parallelization of the XSTAR photoionization program."
+      ],
+      "summary": "Investigated active galactic nuclei, accreting compact objects, and ionized nebulae using X-ray spectroscopy and multiwavelength observations.",
       "url": "https://www.cfa.harvard.edu/",
       "location": "Cambridge, MA, USA"
     },
     {
       "name": "Macquarie University",
       "position": "PhD Researcher",
-      "startDate": "2014-05-24",
-      "endDate": "2010-03-01",
-      "highlights": [],
-      "summary": "Perform IFU data analysis, plasma diagnostics, and chemical analysis of ionized nebulae, along with photoionization and morpho-kinematic modeling.",
+      "startDate": "2010-03-01",
+      "endDate": "2014-05-24",
+      "highlights": [
+        "Investigated Wolf–Rayet planetary nebulae using spatially resolved spectroscopy and numerical models."
+      ],
+      "summary": "Performed integral-field spectroscopy, plasma diagnostics, chemical abundance analysis, photoionization, and three-dimensional morpho-kinematic modeling of ionized nebulae.",
       "url": "https://www.mq.edu.au/",
       "location": "Sydney, NSW, Australia"
     },
@@ -89,8 +134,10 @@
       "position": "Postgraduate Researcher",
       "startDate": "2008-09-01",
       "endDate": "2009-12-10",
-      "highlights": [],
-      "summary": "Study theoretical fluid models of a space plasma containing suprathermal electrons, resulting in the formation of electron-acoustic waves.",
+      "highlights": [
+        "Investigated the properties of electron-acoustic solitary waves."
+      ],
+      "summary": "Studied nonlinear electron-acoustic waves in space plasmas containing suprathermal electrons using theoretical fluid models and numerical methods.",
       "url": "https://www.qub.ac.uk/",
       "location": "Belfast, Northern Ireland, UK"
     },
@@ -99,8 +146,10 @@
       "position": "Visiting Researcher",
       "startDate": "2008-02-01",
       "endDate": "2008-10-31",
-      "highlights": [],
-      "summary": "Conduct an investigation on dual linearized gravity, topological BF Theories, gauge theories, and general relativity.",
+      "highlights": [
+        "Contributed to research on consistent interactions of dual linearized gravity."
+      ],
+      "summary": "Investigated dual formulations of linearized gravity, topological BF theories, gauge theories, and general relativity.",
       "url": "https://www.ucv.ro/en/",
       "location": "Craiova, Dolj, Romania"
     }
@@ -124,7 +173,13 @@
       "startDate": "2008-02-01",
       "endDate": "2009-12-31",
       "score": "Distinction",
-      "courses": ["Plasma Theory", "Experimental Plasma Physics", "Astrophysical Plasmas", "Laser-Produced Plasmas", "Low-Temperature Plasmas"]
+      "courses": [
+        "Plasma Theory",
+        "Experimental Plasma Physics",
+        "Astrophysical Plasmas",
+        "Laser-Produced Plasmas",
+        "Low-Temperature Plasmas"
+      ]
     },
     {
       "institution": "University of Rostock",
@@ -134,15 +189,45 @@
       "startDate": "2005-09-01",
       "endDate": "2007-09-30",
       "score": "Good",
-      "courses": ["Computational Electromagnetics", "Finite Element Methods", "Applied Mathematics", "Numerical Linear Algebra", "Parallel Computing", "Object-Oriented Programming", "Programmable Integrated Circuits", "Microcontrollers", "Controller Design", "Distributed Real-Time Systems", "Advanced VLSI Design"]
+      "courses": [
+        "Computational Electromagnetics",
+        "Finite Element Methods",
+        "Applied Mathematics",
+        "Numerical Linear Algebra",
+        "Parallel Computing",
+        "Object-Oriented Programming",
+        "Programmable Integrated Circuits",
+        "Microcontrollers",
+        "Controller Design",
+        "Distributed Real-Time Systems",
+        "Advanced VLSI Design"
+      ]
     }
   ],
   "awards": [
     {
+      "title": "NASA Fermi Theory Program Grant",
+      "date": "2024",
+      "awarder": "National Aeronautics and Space Administration",
+      "summary": "Principal investigator; $75,000 (2024–2025). Tracing the History and Origin of the Fermi and eROSITA Bubbles using RHD Simulations (80NSSC24K0630)."
+    },
+    {
+      "title": "NASA NICER Guest Observer Program Grant",
+      "date": "2024",
+      "awarder": "National Aeronautics and Space Administration",
+      "summary": "Principal investigator; $42,000 (2024). Monitoring the Nearest Tidal Disruption Event Candidate IGR J12580+0134 (80NSSC23K1098)."
+    },
+    {
       "title": "NASA Astrophysics Data Analysis Program Grant",
       "date": "2022-04-30",
       "awarder": "National Aeronautics and Space Administration",
-      "summary": "Black Hole Spin Survey of Radio-quiet AGN (ADAP 80NSSC22K0626)"
+      "summary": "Principal investigator; $310,000 (2022–2025). Black Hole Spin Survey of Radio-quiet AGN (80NSSC22K0626)."
+    },
+    {
+      "title": "Symmetry Outstanding Reviewer Award",
+      "date": "2018",
+      "awarder": "Symmetry (MDPI)",
+      "summary": "Outstanding reviewer award (CHF 500)."
     },
     {
       "title": "Sigma Xi Grant-in-Aid of Research (GIAR)",
@@ -173,86 +258,286 @@
     {
       "name": "Higher Education Teaching Certificate",
       "issuer": "Harvard University",
-      "startDate": "2021-02-28",
-      "url": "https://harvardx.credential.getsmarter.com/839a6f21-3781-483b-b44d-ced97376cac5"
+      "url": "https://harvardx.credential.getsmarter.com/839a6f21-3781-483b-b44d-ced97376cac5",
+      "date": "2021-02-28"
     },
     {
-      "name": "Applied Data Science with Python, Specialization Certiﬁcate",
+      "name": "Applied Data Science with Python, Specialization Certificate",
       "issuer": "University of Michigan",
-      "startDate": "2020-09-30",
-      "url": "https://coursera.org/verify/specialization/8NLMETU3NJLK"
+      "url": "https://coursera.org/verify/specialization/8NLMETU3NJLK",
+      "date": "2020-09-30"
     }
   ],
   "publications": [
     {
-      "name": "Google Scholar: a2LX8coAAAAJ",
-      "publisher": "Google Scholar",
-      "summary": "",
-      "url": "https://scholar.google.com/citations?user=a2LX8coAAAAJ"
+      "name": "BLACKHOLEWEATHER – Spin-coupled chaotic cold accretion across the meso scale: Kinematics and variability",
+      "publisher": "Astronomy & Astrophysics",
+      "releaseDate": "2026",
+      "url": "https://scixplorer.org/abs/2026A%26A...715A.171P/abstract",
+      "summary": "Piana, O., Gaspari, M., et al. (including A. Danehkar) (2026). Astronomy & Astrophysics, 715, A171."
     },
     {
-      "name": "ORCID: 0000-0003-4552-5997",
-      "publisher": "ORCID",
-      "summary": "",
-      "url": "https://orcid.org/0000-0003-4552-5997"
+      "name": "IGR J12580+0134: The Nearest Tidal Disruption Event and Its Faint Resurrection",
+      "publisher": "The Astrophysical Journal",
+      "releaseDate": "2025",
+      "url": "https://scixplorer.org/abs/2025ApJ...986...50D/abstract",
+      "summary": "Danehkar, A. (2025). The Astrophysical Journal, 986, 50."
     },
     {
-      "name": "Scopus Author ID: 34972723700",
-      "publisher": "Scopus",
-      "summary": "",
-      "url": "http://www.scopus.com/authid/detail.uri?authorId=34972723700"
+      "name": "Accretion-disk Reflection in the Seyfert 1 Galaxy NGC 3783 as Viewed by Chandra Grating Spectroscopy",
+      "publisher": "The Astrophysical Journal",
+      "releaseDate": "2025",
+      "url": "https://scixplorer.org/abs/2025ApJ...982...25D/abstract",
+      "summary": "Danehkar, A., & Brandt, W. N. (2025). The Astrophysical Journal, 982, 25."
     },
     {
-      "name": "ResearcherID: C-2053-2009",
-        "publisher": "Web of Science",
-      "summary": "",
-      "url": "https://www.webofscience.com/wos/author/rid/C-2053-2009"
+      "name": "X-Ray Variability in the Symbiotic Binary RT Cru: Principal Component Analysis",
+      "publisher": "The Astrophysical Journal",
+      "releaseDate": "2024",
+      "url": "https://scixplorer.org/abs/2024ApJ...972..109D/abstract",
+      "summary": "Danehkar, A., Drake, J. J., & Luna, G. J. M. (2024). The Astrophysical Journal, 972, 109."
+    },
+    {
+      "name": "Disentangling the X-ray variability in the Lyman continuum emitter Haro 11",
+      "publisher": "Astronomy & Astrophysics",
+      "releaseDate": "2024",
+      "url": "https://scixplorer.org/abs/2024A%26A...689A.333D/abstract",
+      "summary": "Danehkar, A., Silich, S., Herenz, E. C., & Östlin, G. (2024). Astronomy & Astrophysics, 689, A333."
+    },
+    {
+      "name": "Catastrophic Cooling in Superwinds. III. Nonequilibrium Photoionization",
+      "publisher": "The Astrophysical Journal",
+      "releaseDate": "2022",
+      "url": "https://scixplorer.org/abs/2022ApJ...937...68D/abstract",
+      "summary": "Danehkar, A., Oey, M. S., & Gray, W. J. (2022). The Astrophysical Journal, 937, 68."
+    },
+    {
+      "name": "Morpho-kinematic properties of Wolf-Rayet planetary nebulae",
+      "publisher": "The Astrophysical Journal Supplement Series",
+      "releaseDate": "2022",
+      "url": "https://scixplorer.org/abs/2022ApJS..260...14D/abstract",
+      "summary": "Danehkar, A. (2022). The Astrophysical Journal Supplement Series, 260, 14."
+    },
+    {
+      "name": "MPI_XSTAR: MPI-based Parallelization of the XSTAR Photoionization Program",
+      "publisher": "Publications of the Astronomical Society of the Pacific",
+      "releaseDate": "2018",
+      "url": "https://scixplorer.org/abs/2018PASP..130b4501D/abstract",
+      "summary": "Danehkar, A., Nowak, M. A., Lee, J. C., & Smith, R. K. (2018). Publications of the Astronomical Society of the Pacific, 130, 024501."
     }
   ],
   "skills": [
     {
-      "name": "Astronomy",
-      "level": "Master",
-      "keywords": ["Astrophysics","Plasma Physics","ISM","AGN","Starburst"]
-    },
-    {
-      "name": "Physics",
-      "level": "Master",
-      "keywords": ["Plasma Physics","General Relativity","Theoretical Physics","Mathematical Physics"]
+      "name": "Observational Astrophysics",
+      "keywords": [
+        "X-ray spectroscopy",
+        "Optical and UV spectroscopy",
+        "Integral-field spectroscopy",
+        "Multiwavelength astronomy",
+        "Spectral modeling",
+        "Plasma diagnostics"
+      ]
     },
     {
       "name": "Computational Astrophysics",
-      "level": "Master",
-      "keywords": ["Hydrodynamics","Photoionization","Fluid Dynamics","Radiative Transfer"]
+      "keywords": [
+        "Hydrodynamics",
+        "Photoionization",
+        "Radiative transfer",
+        "Numerical modeling",
+        "Bayesian analysis",
+        "3D morpho-kinematic modeling"
+      ]
+    },
+    {
+      "name": "Theoretical Astrophysics and Physics",
+      "keywords": [
+        "Black hole accretion",
+        "Galactic feedback",
+        "Mathematical physics",
+        "Fluid dynamics",
+        "Plasma physics",
+        "General relativity"
+      ]
+    },
+    {
+      "name": "Scientific Software Development",
+      "keywords": [
+        "Python",
+        "C++",
+        "Fortran",
+        "IDL",
+        "MPI",
+        "Git",
+        "Linux",
+        "Numerical algorithms"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence and Astroinformatics",
+      "keywords": [
+        "Large language models (LLMs)",
+        "AI agents",
+        "Model Context Protocol (MCP)",
+        "Astronomical data discovery",
+        "Benchmarking",
+        "Scientific validation",
+        "AI-assisted software development"
+      ]
     },
     {
       "name": "Computational Science and Engineering",
-      "level": "Master",
-      "keywords": ["Data Analysis","Data Visualization", "Data Science","Parallel Computing","Applied Mathematics","Finite Element Methods","Finite Difference Methods","Numerical Linear Algebra"]
+      "keywords": [
+        "Data analysis",
+        "Data visualization",
+        "Data science",
+        "Parallel computing",
+        "Applied mathematics",
+        "Finite element methods",
+        "Finite difference methods",
+        "Numerical linear algebra"
+      ]
     },
     {
-      "name": "Electrical Engineering",
-      "level": "Master",
-      "keywords": ["Electronics","Microcontrollers","Control Systems","Embedded Systems","FPGA","CPLD"]
-    },
-    {
-      "name": "Computer Engineering",
-      "level": "Master",
-      "keywords": ["Object-Oriented Programming","Parallel Computing","Programmable Logic Devices","Real-Time Operating Systems"]
+      "name": "Electrical and Computer Engineering",
+      "keywords": [
+        "Computational electromagnetics",
+        "Electronics",
+        "Microcontrollers",
+        "Control systems",
+        "Embedded systems",
+        "FPGA",
+        "CPLD",
+        "Object-oriented programming",
+        "Programmable logic devices",
+        "Real-time operating systems"
+      ]
     }
   ],
   "projects": [
     {
-      "name": "GitHub Repositories",
-      "url": "https://github.com/danehkar"
+      "name": "xstar-tools",
+      "summary": "Python and C++ modernization of the XSTAR photoionization code.",
+      "description": "Python and C++ modernization of the XSTAR photoionization code.",
+      "url": "https://github.com/xstar-tools/xstar-tools",
+      "keywords": [
+        "Python",
+        "C++",
+        "Photoionization"
+      ]
+    },
+    {
+      "name": "chianti-tools",
+      "summary": "Plasma diagnostics and chemical abundance analysis using CHIANTI atomic data.",
+      "description": "Plasma diagnostics and chemical abundance analysis using CHIANTI atomic data.",
+      "url": "https://github.com/chianti-tools/chianti-tools",
+      "keywords": [
+        "Python",
+        "C++",
+        "Fortran",
+        "CHIANTI"
+      ]
+    },
+    {
+      "name": "AstroAKD-Bench",
+      "summary": "Benchmarking framework for astronomical data-search agents.",
+      "description": "Benchmarking framework for astronomical data-search agents.",
+      "url": "https://github.com/NASA-IMPACT/astroakd-bench",
+      "keywords": [
+        "AI agents",
+        "MCP",
+        "Benchmarking"
+      ]
+    },
+    {
+      "name": "AtomNeb",
+      "summary": "Python and IDL libraries for atomic data of ionized astrophysical nebulae.",
+      "description": "Python and IDL libraries for atomic data of ionized astrophysical nebulae.",
+      "url": "https://github.com/atomneb/AtomNeb-py",
+      "keywords": [
+        "Python",
+        "IDL",
+        "Atomic data"
+      ]
+    },
+    {
+      "name": "pyEQUIB",
+      "summary": "Python package for plasma diagnostics and chemical abundance analysis.",
+      "description": "Python package for plasma diagnostics and chemical abundance analysis.",
+      "url": "https://github.com/equib/pyEQUIB",
+      "keywords": [
+        "Python",
+        "Plasma diagnostics"
+      ]
+    },
+    {
+      "name": "MPI_XSTAR",
+      "summary": "MPI-based parallelization of the XSTAR photoionization program.",
+      "description": "MPI-based parallelization of the XSTAR photoionization program.",
+      "url": "https://doi.org/10.1088/1538-3873/aa9dff",
+      "keywords": [
+        "MPI",
+        "C++",
+        "Parallel computing"
+      ]
     }
   ],
   "interests": [
     {
-      "name": "Reading / Writing"
+      "name": "High-Energy Astrophysics",
+      "keywords": [
+        "Accreting compact objects",
+        "X-ray binaries",
+        "Tidal disruption events"
+      ]
     },
     {
-      "name": "Open Source"
+      "name": "Black Holes and AGN",
+      "keywords": [
+        "Black hole spins",
+        "Accretion disks",
+        "Ultrafast outflows",
+        "Relativistic jets"
+      ]
+    },
+    {
+      "name": "Galactic Feedback",
+      "keywords": [
+        "Galactic superwinds",
+        "Superbubbles",
+        "Fermi and eROSITA bubbles"
+      ]
+    },
+    {
+      "name": "Interstellar Medium",
+      "keywords": [
+        "Planetary nebulae",
+        "Chemical abundances",
+        "Plasma diagnostics"
+      ]
+    },
+    {
+      "name": "Computational Astrophysics",
+      "keywords": [
+        "Hydrodynamic simulations",
+        "Photoionization modeling"
+      ]
+    },
+    {
+      "name": "Scientific Computing and AI",
+      "keywords": [
+        "Scientific software",
+        "Astronomical data discovery",
+        "AI agents"
+      ]
+    },
+    {
+      "name": "Reading / Writing",
+      "keywords": []
+    },
+    {
+      "name": "Open Source",
+      "keywords": []
     }
   ]
 }
